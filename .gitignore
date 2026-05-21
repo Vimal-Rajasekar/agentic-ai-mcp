@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+myenv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# ChromaDB
+chroma_db/
+memory/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+
+# Build
+dist/
+build/
+
+# Secrets
+.env
+
+# Langfuse
+.langfuse/
+
+# Coverage
+.coverage
+htmlcov/
+
+test_openai.py

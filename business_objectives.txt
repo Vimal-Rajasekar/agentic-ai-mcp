@@ -1,0 +1,3 @@
+Core business objectives:
+1. Improve the efficiency and accuracy of code reviews using AI and machine learning technologies.
+2. Ensure the platform is scalable, reliable, and maintainable.

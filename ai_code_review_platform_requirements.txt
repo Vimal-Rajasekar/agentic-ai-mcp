@@ -1,0 +1,1 @@
+The AI Code Review Platform project aims to build an AI platform that reviews pull requests using CrewAI agents and semantic memory. The tech stack includes FastAPI, CrewAI, ChromaDB, and Redis. Additional requirements include Docker support, production logging, and observability.
